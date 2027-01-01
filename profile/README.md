@@ -2,15 +2,16 @@
 
 # Yamz Labs
 
-We run large open models on one small machine: a 128 GB AMD Ryzen AI Max+ 395 (Strix Halo). We publish the engine and EXL3 quantisations of Qwen3.8-Flash-Next and GLM-5.3-Flash, with quality measured against the official FP8 weights. Every number has a date and a protocol; what we did not measure, we say so. Only gfx1151 with ROCm is tested.
+We build open-source local AI inference software and calibrated model packs to run big open models on one desktop machine: **Apple Silicon (Metal/MLX)**, **NVIDIA (CUDA)** and **AMD Strix Halo (ROCm)**. Every speed and quality number we publish has a date and a protocol; what we did not measure, we say so.
 
 - **Website:** [yamzlabs.com](https://yamzlabs.com)
-- **Engine:** [kyojin](https://github.com/Yamz-Labs/kyojin), built on ExLlamaV3, with a ROCm path for gfx1151.
-- **Models on Hugging Face:**
+- **News:** [@YamzLabs on X](https://x.com/YamzLabs)
+- **Engine:** [kyojin](https://github.com/Yamz-Labs/kyojin) — one native MIT block-graph engine for Mac, NVIDIA and AMD, with OpenAI and Anthropic APIs, continuous batching, speculative decoding, prefix caching and vision.
+- **Model packs on Hugging Face ([yamz-labs](https://huggingface.co/yamz-labs)):**
+  - [DeepSeek-V4.1-Flash-EXL3-Yamz](https://huggingface.co/yamz-labs/DeepSeek-V4.1-Flash-EXL3-Yamz)
   - [Qwen3.8-Flash-Next-EXL3-Yamz](https://huggingface.co/yamz-labs/Qwen3.8-Flash-Next-EXL3-Yamz)
-  - [GLM-5.3-Flash-EXL3-Yamz](https://huggingface.co/yamz-labs/GLM-5.3-Flash-EXL3-Yamz)
-  - [GLM-5.3-Flash-EXL3-Yamz-Uncensored](https://huggingface.co/yamz-labs/GLM-5.3-Flash-EXL3-Yamz-Uncensored)
-  - Kyojin 1.5 release: [MiMo-V2.6-Flash-MOPD-EXL3-Yamz](https://huggingface.co/yamz-labs/MiMo-V2.6-Flash-MOPD-EXL3-Yamz)
-  - [MiMo-V2.6-Flash-MOPD-EXL3-Yamz-Uncensored](https://huggingface.co/yamz-labs/MiMo-V2.6-Flash-MOPD-EXL3-Yamz-Uncensored)
+  - [GLM-5.3-Flash-EXL3-Yamz](https://huggingface.co/yamz-labs/GLM-5.3-Flash-EXL3-Yamz) · [Uncensored](https://huggingface.co/yamz-labs/GLM-5.3-Flash-EXL3-Yamz-Uncensored)
+  - [MiMo-V2.6-Flash-MOPD-EXL3-Yamz](https://huggingface.co/yamz-labs/MiMo-V2.6-Flash-MOPD-EXL3-Yamz) · [Uncensored](https://huggingface.co/yamz-labs/MiMo-V2.6-Flash-MOPD-EXL3-Yamz-Uncensored)
+  - [Flint-40B-A2.5B-EXL3-Yamz](https://huggingface.co/yamz-labs/Flint-40B-A2.5B-EXL3-Yamz) · [Nanbeige4.3-33B-EXL3-Yamz](https://huggingface.co/yamz-labs/Nanbeige4.3-33B-EXL3-Yamz)
 
-Not affiliated with Z.ai, Alibaba, Xiaomi or turboderp.
+Not affiliated with Z.ai, Alibaba, Xiaomi, DeepSeek, Tencent, Mistral, turboderp, AMD, NVIDIA or Apple.
